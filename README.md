@@ -85,7 +85,8 @@ Test the application by adding country names and their corresponding currencies.
 ---
 
 ## Output
-<img width="483" height="451" alt="image" src="https://github.com/user-attachments/assets/f9fe766e-f49c-4e41-925b-c3ca2cf2baa4" />
+<img width="1917" height="1078" alt="image" src="https://github.com/user-attachments/assets/cbe0ea32-e552-40bb-bcb1-6fba38c80829" />
+
 
 
 
