@@ -85,40 +85,10 @@ Test the application by adding country names and their corresponding currencies.
 ---
 
 ## Output
+<img width="483" height="451" alt="image" src="https://github.com/user-attachments/assets/f9fe766e-f49c-4e41-925b-c3ca2cf2baa4" />
 
-### 1. Country List Screen
 
-**Screenshot:**
 
-<!-- Insert country list screenshot here -->
-
-![Country List Screen](screenshots/country-list.png)
-
-### 2. Add Country Screen
-
-**Screenshot:**
-
-<!-- Insert add country screenshot here -->
-
-![Add Country Screen](screenshots/add-country.png)
-
-### 3. Modify Country Screen
-
-**Screenshot:**
-
-<!-- Insert modify country screenshot here -->
-
-![Modify Country Screen](screenshots/modify-country.png)
-
-### 4. Database Operations
-
-**Screenshot:**
-
-<!-- Insert database operations screenshot here -->
-
-![Database Operations](screenshots/database-operations.png)
-
----
 
 ## Result
 
